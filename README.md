@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @gerasua
-- 👀 I’m interested in technology, IA, DevOps, SRE, Kubernetes, Terraform, security, database, OS (Windows, Linux, MacOS)
-- 🌱 I’m currently learning CI/CD, Kubernetes, Terraform, IA.
-- 💞️ I’m looking to collaborate on Python projects and IA projects
+- 👀 I’m interested in technology, AI, DevOps, SRE, Kubernetes, Terraform, security, database, OS (Windows, Linux, MacOS)
+- 🌱 I’m currently learning CI/CD, Kubernetes, Terraform, AI.
+- 💞️ I’m looking to collaborate on Python projects and AI projects
 - 📫 How to reach me: linkedin https://www.linkedin.com/in/gerardosuarez-ti
 
 <!---
