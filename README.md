@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @gerasua
-- 👀 I’m interested in technology, software development, security, database, OS (Windows, Linux, MacOS)
-- 🌱 I’m currently learning Django, Flask, PHP and more
-- 💞️ I’m looking to collaborate on Python projects
-- 📫 How to reach me: Twitter @gerasua
+- 👀 I’m interested in technology, IA, DevOps, SRE, Kubernetes, Terraform, security, database, OS (Windows, Linux, MacOS)
+- 🌱 I’m currently learning CI/CD, Kubernetes, Terraform, IA.
+- 💞️ I’m looking to collaborate on Python projects and IA projects
+- 📫 How to reach me: linkedin https://www.linkedin.com/in/gerardosuarez-ti
 
 <!---
 gerasua/gerasua is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
